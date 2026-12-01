@@ -1,0 +1,9 @@
+{
+  "name": "cae-node-mcp-template",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Dependency-free reference MCP server: search + execute (code mode) with awaitable events.",
+  "scripts": { "start": "node server.mjs", "test": "node test.mjs" },
+  "engines": { "node": ">=20" }
+}
