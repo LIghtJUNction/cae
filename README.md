@@ -48,19 +48,12 @@ Then replace `adapters/demo.mjs` with an adapter for your own target.
 ## Install the skill
 
 ```bash
-git clone https://github.com/LIghtJUNction/cae
-cd cae && ./scripts/install.sh        # links skills/cae into every agent skills dir it finds
-```
-
-Or manually, for your agent:
-
-```bash
-ln -s "$PWD/skills/cae" ~/.agents/skills/cae      # generic
-ln -s "$PWD/skills/cae" ~/.claude/skills/cae      # Claude Code
-ln -s "$PWD/skills/cae" ~/.copilot/skills/cae     # GitHub Copilot CLI
+npx skills add LIghtJUNction/cae
 ```
 
 Then ask your agent: *"use cae to control `<software>`"*.
+
+Manual alternative: `git clone https://github.com/LIghtJUNction/cae && ./cae/scripts/install.sh`.
 
 ## The method
 

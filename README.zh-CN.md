@@ -36,11 +36,12 @@ npm test
 ## 安装技能
 
 ```bash
-git clone https://github.com/LIghtJUNction/cae
-cd cae && ./scripts/install.sh
+npx skills add LIghtJUNction/cae
 ```
 
-或手动软链：`~/.agents/skills/cae`、`~/.claude/skills/cae`、`~/.copilot/skills/cae`。然后对智能体说：“用 cae 控制 `<软件>`”。
+然后对智能体说：“用 cae 控制 `<软件>`”。
+
+手动方式：`git clone https://github.com/LIghtJUNction/cae && ./cae/scripts/install.sh`。
 
 ## 方法
 
