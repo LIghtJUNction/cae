@@ -19,10 +19,10 @@ Observation is **virtual files**. Operation is **editing text**. Time is **`awai
 
 ```js
 // execute
-const before = cae.read('/state/temp.txt');
-cae.edit('/state/target.txt', '<<<<<<< SEARCH\ntarget: 20\n=======\ntarget: 25\n>>>>>>> REPLACE');
-await cae.waitEvent(['temperature_reached'], 10000);
-print(before, '->', cae.read('/state/temp.txt'));
+print(cae.read('/state/temp.txt').trim());
+cae.edit('/state/thermostat.txt', '<<<<<<< SEARCH\nheater: off\n=======\nheater: on\n>>>>>>> REPLACE');
+const r = await cae.waitEvent('target_reached', { timeoutMs: 8000 });
+print('event', r.event?.type);
 ```
 
 The agent writes one program instead of making ten tool calls, and the target stays responsive while the script waits.
