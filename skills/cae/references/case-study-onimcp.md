@@ -70,9 +70,8 @@ Typed primitives (`oni.dig`, `oni.build`, `oni.wire`, …) wrap the underlying h
 await oni.pause();
 const d = await oni.dashboard();
 await oni.dig(10, 20, 14, 24);
-await oni.resume();
+// waitEvent resumes the game, then pauses it again when it returns
 const e = await oni.waitEvent(['building_complete', 'dupe_suffocating'], { maxGameSeconds: 120 });
-await oni.pause();
 return { event: e.event?.type };
 ```
 
