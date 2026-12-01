@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" role="img" aria-labelledby="t d">
   <title id="t">cae logo</title>
-  <desc id="d">A cream C-shaped ring with a baton pointing at a dark core, on a warm sunset gradient</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f97316"/>
-      <stop offset="1" stop-color="#be123c"/>
-    </linearGradient>
-  </defs>
-  <rect width="480" height="480" rx="108" fill="url(#bg)"/>
-  <path d="M330 150 A126 126 0 1 0 330 330" fill="none" stroke="#fff7ed" stroke-width="44" stroke-linecap="round"/>
-  <circle cx="240" cy="240" r="38" fill="#1c1917"/>
-  <line x1="272" y1="208" x2="388" y2="92" stroke="#fff7ed" stroke-width="22" stroke-linecap="round"/>
-  <circle cx="396" cy="84" r="20" fill="#fde68a"/>
+  <desc id="d">One coral core connected to a circle, a square and a triangle: one controller, any kind of target</desc>
+  <rect width="480" height="480" rx="108" fill="#1c1917"/>
+  <g stroke="#a8a29e" stroke-width="10" stroke-linecap="round">
+    <line x1="240" y1="270" x2="240" y2="112"/>
+    <line x1="240" y1="270" x2="108" y2="346"/>
+    <line x1="240" y1="270" x2="372" y2="346"/>
+  </g>
+  <circle cx="240" cy="270" r="54" fill="#fb7185"/>
+  <circle cx="240" cy="270" r="76" fill="none" stroke="#fb7185" stroke-width="6" opacity=".5"/>
+  <circle cx="240" cy="96" r="38" fill="#fde68a"/>
+  <rect x="62" y="316" width="76" height="76" rx="14" fill="#86efac" transform="rotate(-12 100 354)"/>
+  <polygon points="372,302 416,390 328,390" fill="#fed7aa" stroke="#fed7aa" stroke-width="12" stroke-linejoin="round"/>
 </svg>
