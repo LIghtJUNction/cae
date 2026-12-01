@@ -1,26 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" role="img" aria-labelledby="t d">
   <title id="t">cae logo</title>
-  <desc id="d">A hexagon of control nodes around a terminal prompt with an await arrow</desc>
+  <desc id="d">A cream C-shaped ring with a baton pointing at a dark core, on a warm sunset gradient</desc>
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#6366f1"/>
-      <stop offset="1" stop-color="#06b6d4"/>
-    </linearGradient>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#111827"/>
-      <stop offset="1" stop-color="#0b1020"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f97316"/>
+      <stop offset="1" stop-color="#be123c"/>
     </linearGradient>
   </defs>
-  <rect width="480" height="480" rx="96" fill="url(#bg)"/>
-  <g fill="none" stroke="url(#g)" stroke-width="10" stroke-linejoin="round" stroke-linecap="round">
-    <polygon points="240,64 392,152 392,328 240,416 88,328 88,152"/>
-    <path d="M240 64 V120 M392 152 L344 180 M392 328 L344 300 M240 416 V360 M88 328 L136 300 M88 152 L136 180" stroke-width="6" opacity=".6"/>
-    <polyline points="176,200 220,240 176,280" stroke-width="16"/>
-    <line x1="244" y1="284" x2="312" y2="284" stroke-width="16"/>
-  </g>
-  <g fill="url(#g)">
-    <circle cx="240" cy="64" r="14"/><circle cx="392" cy="152" r="14"/><circle cx="392" cy="328" r="14"/>
-    <circle cx="240" cy="416" r="14"/><circle cx="88" cy="328" r="14"/><circle cx="88" cy="152" r="14"/>
-  </g>
-  <circle cx="300" cy="196" r="12" fill="#22d3ee"/>
+  <rect width="480" height="480" rx="108" fill="url(#bg)"/>
+  <path d="M330 150 A126 126 0 1 0 330 330" fill="none" stroke="#fff7ed" stroke-width="44" stroke-linecap="round"/>
+  <circle cx="240" cy="240" r="38" fill="#1c1917"/>
+  <line x1="272" y1="208" x2="388" y2="92" stroke="#fff7ed" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="396" cy="84" r="20" fill="#fde68a"/>
 </svg>
