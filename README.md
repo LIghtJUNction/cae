@@ -6,9 +6,9 @@
 
 `cae` is an agent skill and reference toolkit for turning **any** program — a game, a desktop app, a web app, a CLI, a device — into something an AI agent can observe and operate with a short script.
 
-Instead of shipping dozens of narrow tools, you expose the target through just two MCP tools:
+Instead of shipping dozens of narrow tools, you expose the target through just two operations — delivered as **MCP tools or as a CLI**, whichever fits your agent:
 
-| Tool | Purpose |
+| Operation | Purpose |
 |---|---|
 | `search` | Discover files, operations and events of the target |
 | `execute` | Run a script that reads state, edits state and **awaits events** |
@@ -43,6 +43,13 @@ Register the reference server with any MCP client:
 { "mcpServers": { "demo": { "command": "node", "args": ["/path/to/cae/skills/cae/templates/node-mcp/server.mjs"] } } }
 ```
 
+Or use the same two operations as a CLI (no MCP needed):
+
+```bash
+node cli.mjs search
+echo "return cae.read('/state/temp.txt')" | node cli.mjs execute -
+```
+
 Then replace `adapters/demo.mjs` with an adapter for your own target.
 
 ## Install the skill
@@ -62,7 +69,7 @@ Manual alternative: `git clone https://github.com/LIghtJUNction/cae && ./cae/scr
 3. **Hook it**: API, plugin, mod, patch, proxy, accessibility, or emulation.
 4. **Listen**: turn state changes into sequenced events (diff polling first, patches when precise).
 5. **Expose** state as virtual files and operations as text edits.
-6. **Serve** only `search` and `execute` over MCP.
+6. **Serve** only `search` and `execute` — as an MCP server, a CLI, or both.
 7. **Await** events inside scripts, with budgets and timeouts.
 8. **Verify** on the real target, from the target's own log.
 
@@ -101,7 +108,7 @@ Control only what you own or are authorized to control; respect terms of service
 skills/cae/
   SKILL.md              skill entry
   references/           ladder, events, virtual files, search/execute, code mode, verification, no-hook
-  templates/node-mcp/   tested dependency-free MCP server (search + execute + events)
+  templates/node-mcp/   tested dependency-free MCP server + CLI (search + execute + events)
 scripts/install.sh      link the skill into agent skill directories
 ```
 

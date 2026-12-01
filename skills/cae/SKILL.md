@@ -1,11 +1,11 @@
 ---
 name: cae
-description: Control Anything Engineering. Use when the user wants an agent to control, automate, instrument or extend any software or device — apps, games, browsers, servers, embedded or hardware targets. Picks the deepest viable control layer (API, mod/plugin, in-process hook, protocol, file/state, accessibility, vision, synthetic input, human handoff), builds an MCP server with two tools (search, execute), and makes the script runtime await game/app events. Also use for patching or modding software to expose events, and for designing code-mode tools.
+description: Control Anything Engineering. Use when the user wants an agent to control, automate, instrument or extend any software or device — apps, games, browsers, servers, embedded or hardware targets. Picks the deepest viable control layer (API, mod/plugin, in-process hook, protocol, file/state, accessibility, vision, synthetic input, human handoff), exposes it through two operations (search, execute) as an MCP server or a CLI, and makes the script runtime await game/app events. Also use for patching or modding software to expose events, and for designing code-mode tools.
 ---
 
 # CAE — Control Anything Engineering
 
-Turn a target (any software or device) into something an agent controls by writing code. The finished product is an **MCP server with two tools**:
+Turn a target (any software or device) into something an agent controls by writing code. The finished product is **two operations, delivered as an MCP server or a CLI** (or both; pick what the user's agent supports):
 
 - `search` — discover what exists: virtual files, operations, events, docs. Cheap and read-only.
 - `execute` — run agent-written JavaScript (code mode) with `await` on real events.
@@ -19,7 +19,7 @@ Observation is a **virtual file tree**. Action is **editing text**. Time is **ev
 3. **Probe before building.** Prove one read and one write on the chosen layer (a log line, a file read, one RPC) before designing anything.
 4. **Expose events.** Find or create signals — see [events-and-hooks.md](references/events-and-hooks.md). If you cannot patch, diff state on a timer into a sequenced event hub.
 5. **Model the target as files.** Reads become paths, writes become SEARCH/REPLACE or key/value text edits — see [virtual-files.md](references/virtual-files.md).
-6. **Build the two tools.** Follow [search-execute-mcp.md](references/search-execute-mcp.md); start from `templates/node-mcp` next to this skill.
+6. **Build the two tools.** Follow [search-execute-mcp.md](references/search-execute-mcp.md); start from `templates/node-mcp` next to this skill (`server.mjs` for MCP, `cli.mjs` for `search` / `execute` subcommands).
 7. **Make `execute` await.** Primitives block the script, not the target — see [code-mode.md](references/code-mode.md).
 8. **Close the evidence loop.** Run against the real target, read its logs, fix, repeat. See [verification.md](references/verification.md).
 9. **If hooking is impossible**, use [no-hook-playbook.md](references/no-hook-playbook.md).

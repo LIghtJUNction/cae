@@ -59,3 +59,7 @@ Replace `adapters/demo.mjs` with your target's adapter (files, edit, ops, events
 ## Language choice
 
 JavaScript is the default: every model writes it, `async/await` is native, and mature embeddable engines exist (Node `vm`, QuickJS, Jint for .NET, Rhino/GraalJS for the JVM, V8 for C++). Python or Lua are fine if the target already embeds them. Prefer one language across targets. Compare [zuse scripts](https://github.com/LIghtJUNction/zuse) for desktop input programs: the idea is the same — a small, checked program instead of a pile of tool calls.
+
+## CLI form
+
+The same two operations work as subcommands: `tool search [query]` and `tool execute <code|->` (script on stdin, JSON result on stdout, non-zero exit on failure). Choose CLI when the agent has a shell and the target is stateless between calls or runs a daemon the CLI talks to; choose MCP when the host manages long-lived sessions. `templates/node-mcp/cli.mjs` is a minimal example.

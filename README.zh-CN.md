@@ -6,7 +6,7 @@
 
 `cae` 是一个智能体技能与参考工具包，可把**任何**程序——游戏、桌面应用、网页、命令行、设备——变成智能体能观察、能操作的对象。
 
-不再提供几十个零碎工具，只通过 MCP 暴露两个：
+不再提供几十个零碎工具，只提供两个操作——形态可以是 **MCP 工具，也可以是 CLI**，按你的智能体而定：
 
 | 工具 | 作用 |
 |---|---|
@@ -23,6 +23,13 @@
 git clone https://github.com/LIghtJUNction/cae
 cd cae/skills/cae/templates/node-mcp
 npm test
+```
+
+也可以不用 MCP，直接用 CLI：
+
+```bash
+node cli.mjs search
+echo "return cae.read('/state/temp.txt')" | node cli.mjs execute -
 ```
 
 在 MCP 客户端注册：
@@ -50,7 +57,7 @@ npx skills add LIghtJUNction/cae
 3. Hook：API、插件、Mod、补丁、代理、无障碍或模拟。
 4. 监听：把状态变化变成带序号的事件（先差分轮询，需要精确时再打补丁）。
 5. 状态暴露为虚拟文件，操作为文本编辑。
-6. 通过 MCP 只提供 `search` 与 `execute`。
+6. 只提供 `search` 与 `execute`：MCP、CLI 或两者皆可。
 7. 脚本内 await 事件，带预算与超时。
 8. 在真实目标上、以目标自身日志验证。
 
