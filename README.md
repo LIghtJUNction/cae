@@ -1,8 +1,34 @@
-# cae — Control Anything Engineering
+<p align="center">
+  <img src="assets/logo.svg" width="140" alt="cae logo">
+</p>
 
-**Control any software with code. Two tools, one script, awaitable events.**
+<h1 align="center">cae — Control Anything Engineering</h1>
 
-[Quick start](#quick-start) · [Install the skill](#install-the-skill) · [The method](#the-method) · [Control ladder](#the-control-ladder) · [When you cannot hook it](#when-you-cannot-hook-it) · [Case studies](#case-studies) · [中文](README.zh-CN.md)
+<p align="center"><b>Control any software with code. Two tools, one script, awaitable events.</b></p>
+
+<p align="center">
+  <a href="https://github.com/LIghtJUNction/cae/releases"><img src="https://img.shields.io/github/v/release/LIghtJUNction/cae?style=flat-square&color=6366f1" alt="release"></a>
+  <a href="https://github.com/LIghtJUNction/cae/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/LIghtJUNction/cae/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/LIghtJUNction/cae?style=flat-square&color=06b6d4" alt="license"></a>
+  <a href="https://github.com/LIghtJUNction/cae/stargazers"><img src="https://img.shields.io/github/stars/LIghtJUNction/cae?style=flat-square&color=f59e0b" alt="stars"></a>
+  <a href="https://github.com/LIghtJUNction/cae/commits/main"><img src="https://img.shields.io/github/last-commit/LIghtJUNction/cae?style=flat-square" alt="last commit"></a>
+  <img src="https://img.shields.io/github/repo-size/LIghtJUNction/cae?style=flat-square" alt="repo size">
+  <img src="https://img.shields.io/badge/node-%E2%89%A520-339933?style=flat-square&logo=node.js&logoColor=white" alt="node">
+  <img src="https://img.shields.io/badge/MCP-search%20%2B%20execute-6366f1?style=flat-square" alt="MCP">
+  <img src="https://img.shields.io/badge/agent%20skill-npx%20skills-000?style=flat-square" alt="agent skill">
+  <img src="https://img.shields.io/badge/dependencies-0-brightgreen?style=flat-square" alt="zero dependencies">
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome">
+</p>
+
+<p align="center">
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#install-the-skill">Install the skill</a> ·
+  <a href="#the-method">The method</a> ·
+  <a href="#the-control-ladder">Control ladder</a> ·
+  <a href="#when-you-cannot-hook-it">When you cannot hook it</a> ·
+  <a href="#case-studies">Case studies</a> ·
+  <a href="README.zh-CN.md">中文</a>
+</p>
 
 `cae` is an agent skill and reference toolkit for turning **any** program — a game, a desktop app, a web app, a CLI, a device — into something an AI agent can observe and operate with a short script.
 

@@ -1,8 +1,34 @@
-# cae — 控制一切工程
+<p align="center">
+  <img src="assets/logo.svg" width="140" alt="cae logo">
+</p>
 
-**用代码控制任何软件。两个工具，一段脚本，可 await 的事件。**
+<h1 align="center">cae — 控制一切工程</h1>
 
-[快速开始](#快速开始) · [安装技能](#安装技能) · [方法](#方法) · [控制阶梯](#控制阶梯) · [无法 hook 时](#无法-hook-时) · [案例](#案例) · [English](README.md)
+<p align="center"><b>用代码控制任何软件。两个工具，一段脚本，可 await 的事件。</b></p>
+
+<p align="center">
+  <a href="https://github.com/LIghtJUNction/cae/releases"><img src="https://img.shields.io/github/v/release/LIghtJUNction/cae?style=flat-square&color=6366f1" alt="release"></a>
+  <a href="https://github.com/LIghtJUNction/cae/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/LIghtJUNction/cae/ci.yml?branch=main&style=flat-square&label=CI" alt="CI"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/LIghtJUNction/cae?style=flat-square&color=06b6d4" alt="license"></a>
+  <a href="https://github.com/LIghtJUNction/cae/stargazers"><img src="https://img.shields.io/github/stars/LIghtJUNction/cae?style=flat-square&color=f59e0b" alt="stars"></a>
+  <a href="https://github.com/LIghtJUNction/cae/commits/main"><img src="https://img.shields.io/github/last-commit/LIghtJUNction/cae?style=flat-square" alt="last commit"></a>
+  <img src="https://img.shields.io/github/repo-size/LIghtJUNction/cae?style=flat-square" alt="repo size">
+  <img src="https://img.shields.io/badge/node-%E2%89%A520-339933?style=flat-square&logo=node.js&logoColor=white" alt="node">
+  <img src="https://img.shields.io/badge/MCP-search%20%2B%20execute-6366f1?style=flat-square" alt="MCP">
+  <img src="https://img.shields.io/badge/agent%20skill-npx%20skills-000?style=flat-square" alt="agent skill">
+  <img src="https://img.shields.io/badge/dependencies-0-brightgreen?style=flat-square" alt="zero dependencies">
+  <img src="https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square" alt="PRs welcome">
+</p>
+
+<p align="center">
+  <a href="#快速开始">快速开始</a> ·
+  <a href="#安装技能">安装技能</a> ·
+  <a href="#方法">方法</a> ·
+  <a href="#控制阶梯">控制阶梯</a> ·
+  <a href="#无法-hook-时">无法 hook 时</a> ·
+  <a href="#案例">案例</a> ·
+  <a href="README.md">English</a>
+</p>
 
 `cae` 是一个智能体技能与参考工具包，可把**任何**程序——游戏、桌面应用、网页、命令行、设备——变成智能体能观察、能操作的对象。
 
