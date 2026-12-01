@@ -1,15 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" role="img" aria-labelledby="t d">
-  <title id="t">cae logo</title>
-  <desc id="d">One coral core connected to a circle, a square and a triangle: one controller, any kind of target</desc>
-  <rect width="480" height="480" rx="108" fill="#1c1917"/>
-  <g stroke="#a8a29e" stroke-width="10" stroke-linecap="round">
-    <line x1="240" y1="270" x2="240" y2="112"/>
-    <line x1="240" y1="270" x2="108" y2="346"/>
-    <line x1="240" y1="270" x2="372" y2="346"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="320" viewBox="0 0 720 320" role="img" aria-labelledby="t d">
+  <title id="t">cae</title>
+  <desc id="d">Geometric lowercase wordmark cae with a terracotta letter a on a cream plate</desc>
+  <rect width="720" height="320" rx="72" fill="#f5efe4"/>
+  <g fill="none" stroke-width="40" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M214.5 110.5 A70 70 0 1 0 214.5 209.5" stroke="#1c1917"/>
+    <circle cx="360" cy="160" r="70" stroke="#c2410c"/>
+    <line x1="430" y1="90" x2="430" y2="230" stroke="#c2410c"/>
+    <path d="M495 160 H635 A70 70 0 1 0 614.5 209.5" stroke="#1c1917"/>
   </g>
-  <circle cx="240" cy="270" r="54" fill="#fb7185"/>
-  <circle cx="240" cy="270" r="76" fill="none" stroke="#fb7185" stroke-width="6" opacity=".5"/>
-  <circle cx="240" cy="96" r="38" fill="#fde68a"/>
-  <rect x="62" y="316" width="76" height="76" rx="14" fill="#86efac" transform="rotate(-12 100 354)"/>
-  <polygon points="372,302 416,390 328,390" fill="#fed7aa" stroke="#fed7aa" stroke-width="12" stroke-linejoin="round"/>
 </svg>

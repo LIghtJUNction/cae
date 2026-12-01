@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/logo.svg" width="140" alt="cae logo">
+  <img src="assets/logo.svg" width="300" alt="cae">
 </p>
 
-<h1 align="center">cae — Control Anything Engineering</h1>
+<h1 align="center">Control Anything Engineering</h1>
 
 <p align="center"><b>Control any software with code. Two tools, one script, awaitable events.</b></p>
 

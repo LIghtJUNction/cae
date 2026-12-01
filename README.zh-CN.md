@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="assets/logo.svg" width="140" alt="cae logo">
+  <img src="assets/logo.svg" width="300" alt="cae">
 </p>
 
-<h1 align="center">cae — 控制一切工程</h1>
+<h1 align="center">控制一切工程</h1>
 
 <p align="center"><b>用代码控制任何软件。两个工具，一段脚本，可 await 的事件。</b></p>
 
