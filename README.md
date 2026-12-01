@@ -12,7 +12,6 @@
   <a href="LICENSE"><img src="https://img.shields.io/github/license/LIghtJUNction/cae?style=flat-square&color=06b6d4" alt="license"></a>
   <a href="https://github.com/LIghtJUNction/cae/stargazers"><img src="https://img.shields.io/github/stars/LIghtJUNction/cae?style=flat-square&color=f59e0b" alt="stars"></a>
   <a href="https://github.com/LIghtJUNction/cae/commits/main"><img src="https://img.shields.io/github/last-commit/LIghtJUNction/cae?style=flat-square" alt="last commit"></a>
-  <img src="https://img.shields.io/github/repo-size/LIghtJUNction/cae?style=flat-square" alt="repo size">
   <img src="https://img.shields.io/badge/node-%E2%89%A520-339933?style=flat-square&logo=node.js&logoColor=white" alt="node">
   <img src="https://img.shields.io/badge/MCP-search%20%2B%20execute-6366f1?style=flat-square" alt="MCP">
   <img src="https://img.shields.io/badge/agent%20skill-npx%20skills-000?style=flat-square" alt="agent skill">
