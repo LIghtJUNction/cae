@@ -15,4 +15,5 @@ jobs:
         run: npm test
         working-directory: skills/cae/templates/node-mcp
       - name: Skill frontmatter
-        run: head -1 skills/cae/SKILL.md | grep -q '^---$' && grep -q '^name: cae' skills/cae/SKILL.md
+        run: |
+          head -1 skills/cae/SKILL.md | grep -q '^---$' && grep -q '^name: cae' skills/cae/SKILL.md
